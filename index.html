@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fragment of choice</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <div id="background"></div>
+
+    <div id="menu">
+        <h1>fragment of Choice</h1>
+        <button onclick="newGame()">New Game</button>
+        <button onclick="loadGame()">Resume</button>
+    </div>
+
+    <div id="game">
+        <h2 id="text"></h2>
+        <div id="choices"></div>
+    </div>
+
+    <script src="data/scenes.js"></script>
+    <script src="engine/state.js"></script>
+    <script src="engine/storage.js"></script>
+    <script src="engine/render.js"></script>
+    <script src="main.js"></script>
+</body>
+</html>
